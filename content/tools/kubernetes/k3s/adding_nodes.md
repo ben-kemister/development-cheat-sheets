@@ -11,6 +11,28 @@ tags:
 This page contains information about adding Nodes to an existing k3s cluster.
 <!--more-->
 
+## OS preparation
+
+There are several Operating System configurations that should be applied to both the Worker and Control Nodes.
+
+### Increase `inotify` properties
+
+To prevent running into the default limits you will need to increase the `fs.inotify.max_user_instances` and `fs.inotify.max_user_watches` 
+configuration settings.
+
+See the [inotify](../../../operating_systems/linux/inotify) page for more details. 
+
+### (Ubuntu 26.04 LTS) Configure AppArmor
+
+Some container images—including **CloudNativePG** (`cloudnative-pg`) and **Gogs** (`gogs`)—start as `root` inside the
+container and use lightweight privilege-dropping utilities such as `gosu`, `su-exec`, or process supervisors (`s6-overlay`)
+to step down to a non-root user (such as `postgres` or `git`) and manage child processes.
+
+These container images can have issues with the default AppArmor settings on Ubuntu 26.04 LTS (and higher?).
+
+See the [AppArmor](../../../operating_systems/ubuntu/apparmor) page for more details.
+
+
 ## Adding a Worker Node
 
 To install additional agent nodes and add them to the cluster, run the installation script with the `K3S_URL`, `K3S_TOKEN`,
