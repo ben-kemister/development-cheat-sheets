@@ -55,6 +55,21 @@ By piping the results of `Get-Content` through `Select-String` you can get the e
 Get-Content log.txt | Select-String -Pattern "match" -Context 2,3
 ```
 
+## Get-Command - 
+
+The native PowerShell equivalent to the Unix `which` command is `Get-Command` (or its built-in alias `gcm`).
+
+`Get-Command <name>` / `gcm <name>` locates executables, scripts, PowerShell cmdlets, functions, and aliases. 
+To get just the file path like which does, use `(Get-Command <name>).Source` or `(gcm <name>).Path`
+
+```powershell
+gcm java
+
+CommandType     Name                                               Version    Source
+-----------     ----                                               -------    ------
+Application     java.exe                                           21.0.4.0   C:\path\to\jdk-21.0.4+7\bin\java.exe
+```
+
 ## Write Multiple Lines to a file
 
 ```powershell
@@ -96,7 +111,7 @@ Second line to append
 "@ >> C:\folder\output.txt
 ```
 
-## Get-FileHash
+## `Get-FileHash`
 
 The [Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash) can be used
 to calculate the hash value of a file (or string) using a specific hash algorithm.
