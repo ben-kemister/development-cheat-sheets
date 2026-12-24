@@ -22,7 +22,8 @@ Global skills are located within the user's home directory, for example:
 * `~/.config/opencode/skills/` - OpenCode specific location
 
 Project skills are located within a directory of the git repository, for example:
-* `./.opencode/skills/` - For OpenCode skills
+* `.\.agents\skills\` - Generic location used by many popular agents
+* `./.opencode/skills/` - For OpenCode specific skills
 
 
 ## Installing Skills
