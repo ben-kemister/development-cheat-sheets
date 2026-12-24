@@ -18,6 +18,23 @@ You can use it in a desktop app, in a terminal, on your phone or from your own c
 
 The OpenCode configuration files reside in `~\.config\opencode\`
 
+### Windows Directory Layout
+
+On Windows, the OpenCode CLI follows XDG-style directory layouts under your user profile rather than standard `%APPDATA%` folders:
+
+* **Global configuration & CLI settings:** `%USERPROFILE%\.config\opencode\` (contains `opencode.json` / `opencode.jsonc`, `cli.json` for terminal UI settings, plus `agents/`, `commands/`, `skills/`, and `plugins/`)
+* **Application data, sessions, auth & logs:** `%USERPROFILE%\.local\share\opencode\` (contains `auth.json`, session history, the local database, `log/`, and project data)
+* **Machine-wide / system configuration:** `%ProgramData%\opencode\` (overrides or provides defaults for all users on the machine)
+* **Project-local config:** `<project-root>\opencode.json(c)` or `<project-root>\.opencode\opencode.json(c)`
+
+If you want to verify the exact resolved paths on your machine—including cache, state, temp, and database locations—run:
+
+```powershell
+opencode debug paths
+```
+
+*(You can also pass a specific selector like `config`, `data`, `db`, `cache`, `state`, `log`, `bin`, or `tmp` to print just that single path.)*
+
 
 ## Models
 
