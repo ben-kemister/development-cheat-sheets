@@ -44,12 +44,6 @@ opencode service start
 
 # Restart after config changes
 opencode service restart
-
-# Enable auto-start on boot (Windows)
-opencode service enable
-
-# Disable the service
-opencode service set disabled true
 ```
 
 ## Local Network Setup
@@ -99,22 +93,6 @@ http://<your-local-ip>:<port>
 ```
 
 Browser sessions use cookies and remain authenticated for up to 400 days. Changing the server password signs out all sessions.
-
-## Windows Auto-Start
-
-To ensure the service starts automatically on reboot:
-
-```powershell
-opencode service enable
-```
-
-Verify auto-start is active:
-
-```powershell
-opencode service status
-```
-
-If your `service.json` is in a custom location, ensure the auto-start entry knows about it, or move it to the default location: `%USERPROFILE%\.config\opencode\service.json`
 
 ## Standalone Server
 
