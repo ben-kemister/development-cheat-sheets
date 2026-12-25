@@ -48,10 +48,11 @@ Optional (not required — only add when the page genuinely needs one; see these
 ## Page body
 
 - Open with a 1–3 sentence summary paragraph, then a `<!--more-->` divider on its own line — it controls the summary shown in section listings and child page lists (`content/tools/wireguard.md`).
+- In the opening paragraph, link the core topic/application/service to its official webpage (where possible) — see `[WireGuard®](https://www.wireguard.com/)` in `content/tools/wireguard.md`, `[Jsonnet](https://jsonnet.org/)` in `content/languages/jsonnet.md`, `[Ruby](https://www.ruby-lang.org/en/)` in `content/languages/ruby.md`.
 - `##` for topics, `###` for subsections.
 - Fenced code blocks with a language hint; `shell`, `yaml`, `powershell`, and `text` are the most common.
 - Command references are often tabulated under a "Handy Commands" / "Commands" heading.
-- Internal links use relative paths from the page, with or without the `.md` extension (`[k3s](../tools/kubernetes/k3s)` — see `content/posts/2024-07-28-OIDC-on-k3s/_index.md`).
+- Internal page links use relative paths from the page and must not include the `.md` extension, so they resolve correctly once pages render to `.html` (`[k3s](../tools/kubernetes/k3s)` — see `content/posts/2024-07-28-OIDC-on-k3s/_index.md`).
 - Images and other assets live next to the Markdown and are referenced relatively (`![Pi Zero](./r_pi_zero.png)` — `content/hardware/raspberry-pi/_index.md`). Use a page bundle (directory + `_index.md`) when a page has multiple assets.
 
 ## Section index pages
@@ -87,7 +88,7 @@ Match whichever variant the section already uses. Intro prose goes before the sh
 
    For posts, use `hugo new content posts/YYYY-MM-DD-name.md` instead — it applies `archetypes/default.md` (title from filename, `date`, `draft: true`).
 4. If the page sits under an existing `_index.md` with the children shortcode, nothing else is needed — it is listed automatically.
-5. Review related pages' metadata and links (next section) and update where the change makes them stale.
+5. Review related pages' metadata and links (next section) and update where the change makes them stale or missing.
 
 ## Keeping metadata and related pages current
 
@@ -102,8 +103,12 @@ Tags and relative links are what make the site navigable, and nothing in Hugo wa
    ```
 
    Update front matter or cross-references on pages whose description of the changed topic is now inaccurate.
-4. **Fix broken references after renames/moves** — internal links are relative paths, so a moved page breaks them silently. Grep for the old path and update every reference.
-5. **Build to confirm nothing broke** (see Rules).
+4. **Add inbound links from sibling and child pages** — review sibling pages (same section) and child pages (under the edited page, or under the same parent section) for spots that mention the edited page's topic and would benefit from a link to it, and add or update those links. Prefer linking an existing word or phrase already in the sentence over appending a standalone link or a "for more information, see ..." sentence — it's less verbose and reads more naturally:
+
+   - Preferred: `The k3s cluster uses [Traefik](../tools/traefik) as the ingress controller.`
+   - Avoid: `The k3s cluster uses Traefik as the ingress controller. For more information, see the [Traefik page](../tools/traefik).`
+5. **Fix broken references after renames/moves** — internal links are relative paths, so a moved page breaks them silently. Grep for the old path and update every reference.
+6. **Build to confirm nothing broke** (see Rules).
 
 ## Rules
 

@@ -50,10 +50,11 @@ Guidance for agents working in this repository.
 ### Page body
 
 - A `<!--more-->` divider follows the opening paragraph on most pages (controls the summary shown in child listings) — see `content/tools/wireguard.md`.
+- In the opening paragraph, link the core topic/application/service to its official webpage (where possible) — see `[WireGuard®](https://www.wireguard.com/)` in `content/tools/wireguard.md`, `[Jsonnet](https://jsonnet.org/)` in `content/languages/jsonnet.md`, `[Ruby](https://www.ruby-lang.org/en/)` in `content/languages/ruby.md`.
 - `##` for topics, `###` for subsections.
 - Code blocks are fenced with a language hint; `shell`, `yaml`, `powershell`, and `text` are the most common.
 - Command references are often tabulated under a "Handy Commands" / "Commands" heading — see `content/tools/wireguard.md`, `content/tools/nodejs/_index.md`.
-- Internal links use relative paths, with or without the `.md` extension — see `[k3s](../tools/kubernetes/k3s)` in `content/posts/2024-07-28-OIDC-on-k3s/_index.md`.
+- Internal page links use relative paths from the page and must not include the `.md` extension, so they resolve correctly once pages render to `.html` — see `[k3s](../tools/kubernetes/k3s)` in `content/posts/2024-07-28-OIDC-on-k3s/_index.md`.
 - Images and other assets are stored next to the Markdown and referenced relatively — see `![Pi Zero](./r_pi_zero.png)` in `content/hardware/raspberry-pi/_index.md`.
 - Pages with multiple assets may use a page bundle (directory + `_index.md`) — see `content/posts/2024-07-28-OIDC-on-k3s/`.
 
