@@ -48,7 +48,7 @@ For more information see the [k3s Private Registry](./private_registry) page.
 
 ### Longhorn - multipathd configuration
 
-If you are using [Longhorn](../longhorn/_index) on your cluster you will need to configure `multipathd` to avoid getting 
+If you are using [Longhorn](../longhorn) on your cluster you will need to configure `multipathd` to avoid getting 
 `MountVolume.SetUp failed for volume` errors. For more information see: 
 [Troubleshooting: `MountVolume.SetUp failed for volume` due to multipathd on the node](https://longhorn.io/kb/troubleshooting-volume-with-multipath/)
 

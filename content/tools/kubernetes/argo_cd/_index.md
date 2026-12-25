@@ -51,7 +51,7 @@ data:
 
 ## Managing Argo CD with Argo CD
 
-You can use [Kustomize](./kustomize) to apply any 'last mile' changes to the Argo CD manifests which will allow you to 
+You can use [Kustomize](../kustomize) to apply any 'last mile' changes to the Argo CD manifests which will allow you to 
 [Manage Argo CD Using Argo CD](https://argo-cd.readthedocs.io/en/stable/operator-manual/declarative-setup/#manage-argo-cd-using-argo-cd).
 
 Below is an example `kustomization.yaml` file:

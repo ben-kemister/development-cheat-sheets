@@ -55,7 +55,7 @@ By piping the results of `Get-Content` through `Select-String` you can get the e
 Get-Content log.txt | Select-String -Pattern "match" -Context 2,3
 ```
 
-## Get-Command - 
+## Get-Command
 
 The native PowerShell equivalent to the Unix `which` command is `Get-Command` (or its built-in alias `gcm`).
 

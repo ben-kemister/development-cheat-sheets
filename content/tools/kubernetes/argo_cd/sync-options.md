@@ -13,7 +13,7 @@ the way that Argo CD deals with the manifests.
 ## Create Namespace
 
 You can get Argo CD to automatically create your namespace by adding the `CreateNamespace=true` to the `syncOptions` array
-of the [application](application.md) resource.
+of the [application](application) resource.
 
 For example:
 

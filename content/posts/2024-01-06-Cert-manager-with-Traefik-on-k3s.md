@@ -15,7 +15,7 @@ This post is about the installation and configuration of [cert-manager](../tools
 <!--more-->
 
 I originally started off using the ACME capabilities of the default/native [Traefik](../tools/traefik) instance of 
-[my customised configuration](./2022-04-08-K3s-with-customised-Traefik-ingress.md). 
+[my customised configuration](./2022-04-08-K3s-with-customised-Traefik-ingress). 
 But as the number of apps running in my cluster grew I started to reach the limits of this setup, namely issues with 
 creating and renewing [Let's Encrypt](https://letsencrypt.org/) certificates.
 

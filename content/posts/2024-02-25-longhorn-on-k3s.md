@@ -18,7 +18,7 @@ and configuration of longhorn within the cluster.
 
 # Cluster configuration
 
-The k3s cluster uses [Traefik](../tools/traefik.md) as the ingress controller and uses [cert-manager](../tools/kubernetes/cert-manager) for certificate generation and
+The k3s cluster uses [Traefik](../tools/traefik) as the ingress controller and uses [cert-manager](../tools/kubernetes/cert-manager) for certificate generation and
 management.
 
 For relates posts on these components see:

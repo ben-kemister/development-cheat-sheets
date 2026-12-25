@@ -12,7 +12,7 @@ tags:
 This post is about the setup of OpenID Connect (OIDC) on a Kubernetes [k3s](../../tools/kubernetes/k3s) cluster.
 <!--more-->
 This post use the [kubectl oidc-login plugin](https://github.com/int128/kubelogin?tab=readme-ov-file) and an existing 
-OpenID Connect Provider (like [Keycloak](../tools/keycloak)) to add OIDC functionality to a [k3s](../../tools/kubernetes/k3s) cluster.
+OpenID Connect Provider (like [Keycloak](../../tools/keycloak)) to add OIDC functionality to a [k3s](../../tools/kubernetes/k3s) cluster.
 
 The diagram, from the [kubectl oidc-login plugin](https://github.com/int128/kubelogin?tab=readme-ov-file) documentation, 
 shows how this works:
@@ -82,7 +82,7 @@ roleRef:
 
 ## kubectl setup
 
-1. Install [krew](../tools/kubernetes/kubectl/krew)
+1. Install [krew](../../tools/kubernetes/kubectl/krew)
 2. Update krew plugins: `kubectl krew update`
 3. Install oidc-login kubectl plugin: `kubectl krew install oidc-login`
 4. Set Up oidc-login:

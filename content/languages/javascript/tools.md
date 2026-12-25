@@ -22,6 +22,6 @@ Two popular package managers are [npm](https://npmjs.com) and [yarn](https://yar
 
 # Transpilers and Compliers
 
-If you want to use ECMAScript 2015 (or newer) or [TypeScript]({% link _languages/typescript.md %}) you will need a Transpiler to convert your JavaScript code into something that most browsers can handle.
+If you want to use ECMAScript 2015 (or newer) or [TypeScript](../typescript) you will need a Transpiler to convert your JavaScript code into something that most browsers can handle.
 
 [Babel](https://babeljs.io) is a popular JavaScript Transpiler/Compiler which can convert JavaScript to be ES5 compatible.

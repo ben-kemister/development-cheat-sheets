@@ -35,7 +35,7 @@ report the database as locked. Apparently a known limitation of using SQLite on 
 ## My file based hacked solution
 
 So ideally in this type of situation you would move to using a database that is better suited to handling network traffic, 
-like [my Gogs DB migration]({{< ref "/posts/2023-06-23-Gogs-SQLite-to-MariaDB-migration.md">}}). But in this instance I 
+like [my Gogs DB migration](2023-06-23-Gogs-SQLite-to-MariaDB-migration). But in this instance I 
 wanted to try a container based solution still using SQLite.
 
 For most _small scale_ situations SQLite performs great if the database file(s) are stored on a drive on the same host 

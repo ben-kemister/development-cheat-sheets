@@ -18,6 +18,6 @@ To use one (or more) SpringBoot profiles you can:
 
 ## Profiles and properties files
 
-You can use profiles to load specific [properties](./properties) files when they are active.
+You can use profiles to load specific [properties](./configuration/properties) files when they are active.
 These additional properties files use the naming convention `application-<PROFILE_NAME>.yaml` or `application-<PROFILE_NAME>.properties`
 and will load the contents of these files overriding any properties present in the default/main properties file.

@@ -36,7 +36,7 @@ For Windows 11, the users' directory can be found at `/mnt/c/Users/<USERID>`
 
 You can use symlinks to share configuration between tools that are used in both Windows and (wsl) Linux.
 
-For example the configuration for the [kubectl](../../tools/kubernetes/kubectl) tool typically resides within the users'
+For example the configuration for the [kubectl](../../../tools/kubernetes/kubectl) tool typically resides within the users'
 `.kube` directory.
 
 To share the configuration so that it works the same on Windows and Linux you can create a symlink on the linux system

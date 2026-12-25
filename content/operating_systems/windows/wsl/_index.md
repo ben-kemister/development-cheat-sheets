@@ -24,7 +24,7 @@ This page contains information about the use of the [Windows Subsystem for Linux
 | `wsl -l`                                | [List the installed distributions](https://learn.microsoft.com/en-us/windows/wsl/basic-commands#list-available-linux-distributions) |
 | `wsl --set-default <Distribution Name>` | [Set default Linux distribution](https://learn.microsoft.com/en-us/windows/wsl/basic-commands#set-default-linux-distribution)       |
 | `wsl bash -c "<bash command string>"`   | [Run a (bash) command](./commands)                                                                                                  |
-| `wsl -e <bash_script>`                  | [Execute a script](./script)                                                                                                        |
+| `wsl -e <bash_script>`                  | [Execute a script](./scripts)                                                                                                        |
 | `wsl --terminate <Distribution Name>`   | To terminate a specific WSL distribution                                                                                            |
 
 ## Matching `wsl` output
