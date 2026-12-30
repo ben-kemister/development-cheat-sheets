@@ -59,7 +59,7 @@ template:
   - matrix_id
   - matrix_pw
 urls:
-  - "matrixs://${MATRIX_ID}:${MATRIX_PW}@matrix.org/!HcTu...CezkNEJBofheCFmoIY5mAro?hsreq=no"
+  - "matrixs://${MATRIX_ID}:${MATRIX_PW}@matrix.org/!HcTu...moIY5mAro?hsreq=no"
 ```
 
 When debugging, run the CLI with `-vv` and check the Matrix request path: with `hsreq=no` the `/join/` path should end with the room ID (`%21HcTu...CezkNEJBofheCFmoIY5mAro`) and contain no appended `%3Amatrix.org`.
