@@ -6,7 +6,7 @@ tags:
 - skills
 ---
 
-This page contains information about installing and using agent skills.
+This page contains information about installing and using agent [skills](https://www.skills.sh/).
 <!--more-->
 
 ## Topic Specific Pages
